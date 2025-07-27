@@ -7,4 +7,5 @@ app.get('/', (req: Request, res: Response) => {
   res.send('Hello from Express + TypeScript on Vercel!');
 });
 
-export const handler = serverless(app);
+// ✅ DEFAULT EXPORT required by Vercel
+export default serverless(app);
